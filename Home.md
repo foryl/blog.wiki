@@ -1,1 +1,1 @@
-编码原则
+[编码原则](https://github.com/foryl/blog/wiki/%E7%BC%96%E7%A0%81%E5%8E%9F%E5%88%99)
